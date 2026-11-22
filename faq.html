@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pertanyaan yang Sering Ditanyakan tentang Puffin — Puffin</title>
+  <meta name="description" content="Jawaban atas pertanyaan seputar Puffin: fitur aplikasi, hewan yang didukung, kolaborasi Puffin x Royal Canin, dan cara menghubungi tim Puffin.">
+  <meta name="theme-color" content="#FFF8E7">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pertanyaan yang Sering Ditanyakan tentang Puffin">
+  <meta property="og:description" content="Jawaban atas pertanyaan seputar Puffin: fitur aplikasi, hewan yang didukung, kolaborasi Puffin x Royal Canin, dan cara menghubungi tim Puffin.">
+  <meta property="og:image" content="images/logo-full.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <link rel="stylesheet" href="css/article.css?v=11">
+  <link rel="stylesheet" href="css/faq.css?v=11">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- SVG sprite: copied from index.html, keep the two in sync -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="d-paw" viewBox="0 0 64 64">
+    <g fill="currentColor">
+      <path d="M32 30C42 30 50 40 50 47 50 54 44 56.5 38 55 35.5 54.4 34 54 32 54 30 54 28.5 54.4 26 55 20 56.5 14 54 14 47 14 40 22 30 32 30Z"/>
+      <ellipse cx="15" cy="27" rx="5.5" ry="7.5" transform="rotate(-22 15 27)"/>
+      <ellipse cx="25.5" cy="15.5" rx="5.8" ry="8"/>
+      <ellipse cx="38.5" cy="15.5" rx="5.8" ry="8"/>
+      <ellipse cx="49" cy="27" rx="5.5" ry="7.5" transform="rotate(22 49 27)"/>
+    </g>
+  </symbol>
+
+  <!-- UI icons (24px, stroked) -->
+  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-syringe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2l4 4M20 4l-3.5 3.5M13.5 4.5l6 6M18 9l-9 9H6v-3l9-9M6 18l-3.5 3.5M10.5 10.5l2 2M13 8l2 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6.2 7-11.5a7 7 0 0 0-14 0c0 5.3 7 11.5 7 11.5z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l2.5-6 4.5 12 3-8 1.5 2H22"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 7 0 0 1-18 0z"/><path d="M9 8c0-1.5 1.5-2 1.5-3.5M14 8c0-1.5 1.5-2 1.5-3.5"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4.5" r="1.8"/><path d="M9 21l2.5-6.5L14 17v4M11.5 14.5l1-5.5-3.5 1.5L7.5 13M12.5 9l2.5 3 3 1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11L12 3.5l8.5 7.5V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-rate" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="currentColor"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17M6.5 16l4-5 3.5 3 5-7"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5c.7 4 2.5 5.8 6.5 6.5-4 .7-5.8 2.5-6.5 6.5-.7-4-2.5-5.8-6.5-6.5 4-.7 5.8-2.5 6.5-6.5zM18 14.5c.3 1.8 1.2 2.7 3 3-1.8.3-2.7 1.2-3 3-.3-1.8-1.2-2.7-3-3 1.8-.3 2.7-1.2 3-3z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.5l7.5 3L21 3l-7.5 18-3-7.5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9.5C7.5 20 4 17 4 12V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4M8.2 13.2l7.6 4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5M12 17.5v.01"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5v11a3.5 3.5 0 1 1-3.5-3.5M14 3.5c.5 2.5 2.5 4.5 5 4.5"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.3 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3.2v17.6c0 .5.5.8.9.5l14.6-8.8c.4-.2.4-.8 0-1L5.9 2.7c-.4-.3-.9 0-.9.5z"/></symbol>
+</svg>
+
+<a class="skip" href="#main" lang="en">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" lang="en">
+  <div class="nav-inner">
+    <a class="logo" href="index.html" aria-label="Puffin home">
+      <img src="images/logo-lockup.png" alt="Puffin" width="1174" height="266">
+    </a>
+    <nav class="nav-menu" aria-label="Main">
+      <a href="index.html#about">About</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#mission">Mission</a>
+      <a href="index.html#journal">Journal</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a class="nav-ask" href="index.html#ask"><svg><use href="#i-sparkles"/></svg>Ask Puff</a>
+      <a class="btn btn-dark nav-menu-cta" href="index.html#download">Get the app</a>
+    </nav>
+    <a class="btn btn-dark btn-sm nav-cta" href="index.html#download">Get the app</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ PAGE HEADER ============ -->
+  <header class="article-hero faq-hero">
+    <img class="faq-hero-mark" src="images/logo-mark.png" alt="" aria-hidden="true" width="499" height="400">
+    <div class="container article-head">
+      <a class="back-link" href="index.html" lang="en"><svg><use href="#i-arrow"/></svg>Back to Puffin</a>
+      <p class="label">Puffin · Media FAQ</p>
+      <h1 class="article-title">
+        <span class="t-line">Pertanyaan yang Sering</span>
+        <span class="t-line"><em>Ditanyakan tentang Puffin</em></span>
+      </h1>
+      <p class="faq-hero-lead">Apabila terdapat pertanyaan atau informasi lebih lanjut yang belum tercantum dalam FAQ ini, silakan menghubungi tim Puffin melalui email <a href="mailto:petcarepuffin@gmail.com">petcarepuffin@gmail.com</a>. Kami dengan senang hati akan membantu memberikan informasi yang dibutuhkan.</p>
+    </div>
+  </header>
+
+  <!-- ============ QUESTIONS ============ -->
+  <div class="container faq-page">
+    <aside class="faq-filter" aria-label="Kategori pertanyaan">
+      <p class="faq-filter-title">Kategori</p>
+      <div class="faq-cats">
+          <button class="faq-cat" type="button" data-cat="all" aria-pressed="true">Semua<b>14</b></button>
+          <button class="faq-cat" type="button" data-cat="tentang" aria-pressed="false">Tentang Puffin<b>4</b></button>
+          <button class="faq-cat" type="button" data-cat="fitur" aria-pressed="false">Fitur<b>2</b></button>
+          <button class="faq-cat" type="button" data-cat="produk" aria-pressed="false">Kolaborasi &amp; Produk<b>7</b></button>
+          <button class="faq-cat" type="button" data-cat="media" aria-pressed="false">Media &amp; Kontak<b>1</b></button>
+      </div>
+      <p class="faq-count" data-faq-count aria-live="polite">Menampilkan 14 dari 14 pertanyaan</p>
+    </aside>
+
+    <div class="faq-list faq-list--page">
+      <div class="faq-item is-open" id="q1" data-cat="tentang">
+        <h3><button class="faq-q" aria-expanded="true" aria-controls="faq-a1" id="faq-q1"><span class="faq-n">01</span><span class="faq-qt">Apa itu Puffin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>Puffin merupakan platform digital yang dirancang untuk membantu pemilik hewan peliharaan dalam mengelola berbagai kebutuhan serta memantau kesehatan anabul secara lebih praktis dan terorganisasi. Melalui satu platform, Puffin menyediakan berbagai fitur yang memungkinkan pemilik mencatat riwayat kesehatan, mengatur pengingat perawatan, memantau aktivitas harian, hingga menemukan klinik atau dokter hewan terdekat. Kehadiran Puffin bertujuan membantu pemilik agar lebih mudah memperhatikan kebutuhan peliharaan dan membangun kebiasaan perawatan yang lebih teratur dalam kehidupan sehari-hari.</p></div></div>
+      </div>
+      <div class="faq-item" id="q2" data-cat="tentang">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2"><span class="faq-n">02</span><span class="faq-qt">Apa tujuan utama Puffin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>Puffin memiliki tujuan untuk meningkatkan kesadaran pemilik hewan terhadap pentingnya perawatan, kesehatan, dan kesejahteraan hewan peliharaan. Puffin ingin membantu pemilik menjalankan tanggung jawab perawatan dengan lebih mudah melalui pemanfaatan teknologi digital. Tujuan tersebut diwujudkan melalui empat nilai utama, yaitu Compassion, Responsibility, Convenience, dan Well-being. Keempat nilai ini mencerminkan kepedulian terhadap hewan, tanggung jawab dalam memenuhi kebutuhannya, kemudahan dalam mengelola perawatan, serta perhatian terhadap kesehatan fisik dan kesejahteraan emosional hewan peliharaan.</p></div></div>
+      </div>
+      <div class="faq-item" id="q3" data-cat="fitur">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3"><span class="faq-n">03</span><span class="faq-qt">Apa saja fitur yang tersedia di platform Puffin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>Puffin menyediakan berbagai fitur yang dirancang untuk membantu pemilik mengelola kebutuhan dan memantau kondisi hewan peliharaan dalam satu platform. Fitur-fitur tersebut meliputi:</p><ul><li><b>Health Tracker:</b> Memungkinkan pemilik mencatat dan menyimpan informasi kesehatan hewan, mulai dari riwayat pemeriksaan, jadwal vaksinasi, vaksin booster, hingga rekam medis. Informasi tersebut dapat menjadi referensi bagi pemilik untuk memantau riwayat kesehatan anabul.</li><li><b>Daily Reminder:</b> Membantu pemilik mengatur pengingat untuk berbagai kebutuhan rutin, seperti jadwal pemberian makan dan aktivitas harian, sehingga perawatan dapat dilakukan secara lebih teratur.</li><li><b>Nearby Veterinary Clinic:</b> Memudahkan pemilik menemukan informasi mengenai klinik atau dokter hewan terdekat berdasarkan lokasi ketika membutuhkan layanan pemeriksaan hewan.</li><li><b>Daily Activity Tracker:</b> Memungkinkan pemilik mencatat berbagai aktivitas dan kondisi harian hewan, seperti aktivitas fisik, kondisi perasaan, kondisi reproduksi, serta nafsu makan. Catatan ini dapat membantu pemilik mengenali perubahan kebiasaan peliharaan.</li><li><b>Ask Puff:</b> Merupakan asisten digital yang menyediakan informasi umum seputar perawatan, kebutuhan, dan kebiasaan hewan peliharaan untuk membantu pemilik memperoleh informasi awal.</li></ul><p>Melalui berbagai fitur tersebut, Puffin berupaya menghadirkan pengalaman pengelolaan perawatan hewan yang lebih praktis dan terintegrasi.</p></div></div>
+      </div>
+      <div class="faq-item" id="q4" data-cat="tentang">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4"><span class="faq-n">04</span><span class="faq-qt">Hewan apa saja yang dapat menggunakan Puffin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>Puffin ditujukan bagi pemilik empat jenis hewan peliharaan, yaitu anjing, kucing, kelinci, dan hamster. Setiap jenis hewan memiliki karakteristik, kebiasaan, serta kebutuhan perawatan yang berbeda. Oleh karena itu, Puffin membantu pemilik mencatat dan mengelola berbagai informasi terkait kebutuhan peliharaan mereka agar perawatan sehari-hari dapat dilakukan dengan lebih terorganisasi dan sesuai dengan karakteristik masing-masing hewan.</p></div></div>
+      </div>
+      <div class="faq-item" id="q5" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5"><span class="faq-n">05</span><span class="faq-qt">Apa yang melatarbelakangi kolaborasi Puffin dengan Royal Canin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>Kolaborasi Puffin dengan Royal Canin dilatarbelakangi oleh kesamaan perhatian terhadap pentingnya kesehatan dan kesejahteraan hewan peliharaan. Melalui kolaborasi ini, Puffin memperluas inovasinya dengan menghadirkan tiga produk baru yang terdiri dari suplemen pendukung ketenangan, makanan basah, dan makanan kering. Kolaborasi ini juga menjadi bagian dari upaya Puffin untuk menghadirkan pilihan yang dapat melengkapi kebutuhan perawatan hewan peliharaan, sekaligus memperkuat pesan bahwa perhatian terhadap anabul tidak hanya mencakup aktivitas dan pemantauan kesehatan, tetapi juga pemenuhan kebutuhan nutrisi.</p></div></div>
+      </div>
+      <div class="faq-item" id="q6" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6"><span class="faq-n">06</span><span class="faq-qt">Produk apa saja yang diluncurkan melalui kolaborasi Puffin x Royal Canin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div><p>Melalui kolaborasi Puffin x Royal Canin, terdapat tiga produk yang diperkenalkan dengan karakteristik dan fokus yang berbeda, yaitu:</p><ul><li><b>Calm Support Supplement:</b> Suplemen pendukung ketenangan untuk anjing dan kucing yang hadir dalam bentuk soft chew agar lebih praktis diberikan.</li><li><b>Ocean Harvest Wet Food:</b> Produk makanan basah dengan kombinasi salmon dan pumpkin yang memiliki tekstur layered mousse serta dilengkapi tambahan gravy.</li><li><b>Forest Feast Dry Food:</b> Produk makanan kering dengan kombinasi chicken dan blueberry yang memadukan tekstur renyah dengan bagian dalam yang lebih lembut.</li></ul><p>Ketiga produk tersebut diperkenalkan sebagai pilihan yang melengkapi kebutuhan perawatan hewan peliharaan, dengan memperhatikan karakteristik masing-masing produk dan kebutuhan anabul.</p></div></div>
+      </div>
+      <div class="faq-item" id="q7" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7"><span class="faq-n">07</span><span class="faq-qt">Apa itu Calm Support Supplement?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div><p>Calm Support Supplement merupakan suplemen pendukung ketenangan yang ditujukan untuk anjing dan kucing. Produk ini hadir dalam bentuk soft chew yang dirancang agar lebih praktis untuk diberikan kepada hewan peliharaan. Calm Support Supplement ditujukan untuk mendukung pengelolaan kondisi yang dapat memicu stres atau ketidaknyamanan, seperti perubahan lingkungan, perjalanan, maupun suara bising. Kehadiran produk ini menjadi salah satu pilihan pendukung perawatan hewan, terutama ketika pemilik menghadapi situasi yang berpotensi memengaruhi kenyamanan anabul. Penggunaan suplemen tetap perlu memperhatikan petunjuk penggunaan dan rekomendasi dokter hewan.</p></div></div>
+      </div>
+      <div class="faq-item" id="q8" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a8" id="faq-q8"><span class="faq-n">08</span><span class="faq-qt">Apa keunggulan Ocean Harvest Wet Food?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div><p>Ocean Harvest Wet Food merupakan produk makanan basah dengan kombinasi salmon dan pumpkin yang menawarkan karakteristik tekstur layered mousse dengan tambahan gravy. Perpaduan tersebut memberikan pengalaman tekstur yang berbeda dibandingkan makanan kering. Produk ini dapat menjadi salah satu pilihan makanan basah bagi pemilik yang ingin memberikan variasi dalam pemberian makanan kepada hewan peliharaan. Dalam memilih makanan, pemilik tetap perlu memperhatikan kesesuaian produk dengan jenis hewan, usia, serta kebutuhan nutrisinya.</p></div></div>
+      </div>
+      <div class="faq-item" id="q9" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a9" id="faq-q9"><span class="faq-n">09</span><span class="faq-qt">Apa keunggulan Forest Feast Dry Food?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a9" role="region" aria-labelledby="faq-q9"><div><p>Forest Feast Dry Food merupakan produk makanan kering dengan kombinasi chicken dan blueberry. Salah satu karakteristik yang ditawarkan adalah perpaduan tekstur renyah pada bagian luar dengan bagian dalam yang lebih lembut. Kombinasi tersebut memberikan karakteristik tersendiri pada produk sekaligus menjadi alternatif pilihan makanan kering bagi anjing dan kucing. Pemilik dapat mempertimbangkan produk ini dengan tetap memperhatikan kebutuhan nutrisi, kondisi kesehatan, serta kesesuaian makanan dengan hewan peliharaan masing-masing.</p></div></div>
+      </div>
+      <div class="faq-item" id="q10" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a10" id="faq-q10"><span class="faq-n">10</span><span class="faq-qt">Apa perbedaan Ocean Harvest Wet Food dan Forest Feast Dry Food?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a10" role="region" aria-labelledby="faq-q10"><div><p>Perbedaan utama kedua produk terletak pada jenis makanan, kombinasi bahan, dan karakteristik teksturnya. Ocean Harvest Wet Food merupakan makanan basah dengan kombinasi salmon dan pumpkin, serta memiliki tekstur layered mousse yang dilengkapi gravy. Sementara itu, Forest Feast Dry Food merupakan makanan kering dengan kombinasi chicken dan blueberry, yang menawarkan tekstur renyah dengan bagian dalam lebih lembut. Keduanya menghadirkan pilihan makanan dengan karakteristik berbeda sehingga pemilik dapat mempertimbangkan jenis produk yang sesuai dengan kebutuhan dan preferensi hewan peliharaan.</p></div></div>
+      </div>
+      <div class="faq-item" id="q11" data-cat="produk">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a11" id="faq-q11"><span class="faq-n">11</span><span class="faq-qt">Bagaimana cara menentukan produk yang sesuai untuk hewan peliharaan?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a11" role="region" aria-labelledby="faq-q11"><div><p>Dalam menentukan produk yang tepat, pemilik perlu mempertimbangkan beberapa aspek, seperti jenis hewan, usia, kondisi kesehatan, tingkat aktivitas, serta kebutuhan nutrisinya. Selain itu, penting untuk membaca informasi komposisi, petunjuk pemberian, dan rekomendasi penggunaan yang tercantum pada kemasan produk. Setiap hewan memiliki kebutuhan yang berbeda sehingga pemilihan makanan maupun suplemen sebaiknya tidak dilakukan secara sembarangan. Apabila hewan memiliki kondisi kesehatan tertentu atau membutuhkan penanganan khusus, pemilik disarankan berkonsultasi dengan dokter hewan untuk memperoleh rekomendasi yang sesuai.</p></div></div>
+      </div>
+      <div class="faq-item" id="q12" data-cat="fitur">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a12" id="faq-q12"><span class="faq-n">12</span><span class="faq-qt">Apakah Ask Puff dapat menggantikan konsultasi dengan dokter hewan?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a12" role="region" aria-labelledby="faq-q12"><div><p>Tidak. Ask Puff merupakan asisten digital yang dirancang untuk membantu pemilik memperoleh informasi umum seputar perawatan, kebutuhan, dan kebiasaan hewan peliharaan. Fitur ini dapat digunakan sebagai sumber informasi awal untuk membantu pemilik memahami berbagai hal terkait perawatan anabul. Namun, Ask Puff tidak dapat menggantikan pemeriksaan, diagnosis, maupun penanganan medis oleh dokter hewan. Apabila hewan menunjukkan gejala sakit, perubahan perilaku yang tidak biasa, atau kondisi kesehatan yang mengkhawatirkan, pemilik tetap disarankan untuk berkonsultasi langsung dengan dokter hewan agar memperoleh pemeriksaan dan penanganan yang tepat.</p></div></div>
+      </div>
+      <div class="faq-item" id="q13" data-cat="tentang">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a13" id="faq-q13"><span class="faq-n">13</span><span class="faq-qt">Apa arti tagline Puffin, “A Happier Life for Every Paw”?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a13" role="region" aria-labelledby="faq-q13"><div><p>Tagline “A Happier Life for Every Paw” mencerminkan visi Puffin untuk mendukung terciptanya kehidupan yang lebih sehat dan bahagia bagi setiap hewan peliharaan. Tagline ini menggambarkan keyakinan bahwa setiap hewan berhak mendapatkan perhatian, kasih sayang, dan perawatan yang layak. Melalui platform digital dan inovasi produk yang dihadirkan, Puffin ingin mendorong pemilik agar lebih peduli terhadap berbagai aspek kesejahteraan anabul, mulai dari pemantauan kesehatan, pengaturan aktivitas, pemenuhan nutrisi, hingga perhatian terhadap kebutuhan sehari-hari. Bagi Puffin, menciptakan kehidupan yang lebih bahagia bagi hewan dimulai dari kepedulian dan tanggung jawab pemilik.</p></div></div>
+      </div>
+      <div class="faq-item" id="q14" data-cat="media">
+        <h3><button class="faq-q" aria-expanded="false" aria-controls="faq-a14" id="faq-q14"><span class="faq-n">14</span><span class="faq-qt">Bagaimana cara mendapatkan informasi lebih lanjut mengenai Puffin dan kolaborasi bersama Royal Canin?</span><span class="faq-plus"><svg><use href="#i-plus"/></svg></span></button></h3>
+        <div class="faq-a" id="faq-a14" role="region" aria-labelledby="faq-q14"><div><p>Untuk memperoleh informasi lebih lanjut mengenai Puffin, fitur platform, maupun produk hasil kolaborasi bersama Royal Canin, masyarakat dan rekan media dapat mengakses kanal komunikasi resmi Puffin melalui website <a href="https://puffin-id.netlify.app" target="_blank" rel="noopener">https://puffin-id.netlify.app</a> dan Instagram <a href="https://www.instagram.com/carewithpuffin" target="_blank" rel="noopener">@carewithpuffin</a>. Khusus bagi jurnalis yang membutuhkan informasi tambahan, materi publikasi, atau keperluan wawancara terkait kolaborasi ini, dapat menghubungi tim Puffin melalui email <a href="mailto:petcarepuffin@gmail.com">petcarepuffin@gmail.com</a>. Tim Puffin dengan senang hati akan membantu memenuhi kebutuhan informasi yang diperlukan.</p></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="container faq-contact-wrap" aria-labelledby="contact-title">
+    <div class="faq-contact" data-reveal>
+      <div>
+        <p class="label">Untuk media &amp; masyarakat</p>
+        <h2 id="contact-title">Masih ada pertanyaan? <em>Hubungi tim Puffin.</em></h2>
+        <p>Khusus bagi jurnalis yang membutuhkan informasi tambahan, materi publikasi, atau keperluan wawancara terkait kolaborasi ini, tim Puffin dengan senang hati akan membantu.</p>
+      </div>
+      <div class="contact-list">
+        <a class="contact-row" href="mailto:petcarepuffin@gmail.com">
+          <span class="contact-ico"><svg><use href="#i-mail"/></svg></span>
+          <span class="contact-txt"><small>Email</small><b>petcarepuffin@gmail.com</b></span>
+          <svg><use href="#i-arrow"/></svg>
+        </a>
+        <a class="contact-row" href="https://puffin-id.netlify.app" target="_blank" rel="noopener">
+          <span class="contact-ico"><svg><use href="#i-link"/></svg></span>
+          <span class="contact-txt"><small>Website</small><b>puffin-id.netlify.app</b></span>
+          <svg><use href="#i-arrow"/></svg>
+        </a>
+        <a class="contact-row" href="https://www.instagram.com/carewithpuffin" target="_blank" rel="noopener">
+          <span class="contact-ico"><svg><use href="#i-insta"/></svg></span>
+          <span class="contact-txt"><small>Instagram</small><b>@carewithpuffin</b></span>
+          <svg><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <div class="container faq-cta-wrap">
+      <section class="article-cta" data-reveal>
+        <img class="cta-watermark" src="images/logo-mark-cream.png" alt="" aria-hidden="true" width="499" height="400" loading="lazy">
+        <h2>Every paw deserves better care.</h2>
+        <p>Catat kesehatan, atur pengingat, dan temukan dokter hewan terdekat — semuanya di Puffin.</p>
+        <div class="article-cta-actions">
+          <a class="btn-store btn-store--sm btn-store--light" href="index.html#download"><svg><use href="#i-apple"/></svg><span><small>Download on the</small>App Store</span></a>
+          <a class="btn-store btn-store--sm btn-store--light" href="index.html#download"><svg><use href="#i-play"/></svg><span><small>Get it on</small>Google Play</span></a>
+          <a class="cta-ask" href="index.html#ask"><svg><use href="#i-sparkles"/></svg>Tanya Puff</a>
+        </div>
+      </section>
+  </div>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" lang="en">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="index.html" aria-label="Puffin home">
+        <img src="images/logo-lockup.png" alt="Puffin" width="1174" height="266" loading="lazy">
+      </a>
+      <p>A happier life for every paw. Health, reminders, activity and vets — all in one calm app.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/carewithpuffin" aria-label="Instagram" target="_blank" rel="noopener"><svg><use href="#i-insta"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg><use href="#i-tiktok"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a>
+        <a href="mailto:petcarepuffin@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="index.html#about">About us</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#journal">Journal</a>
+      <a href="faq.html">FAQ</a>
+      <a href="index.html#ask">Ask Puff</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="index.html#mission">Vision &amp; mission</a>
+      <a href="index.html#values">Core values</a>
+      <a href="index.html#download">Download</a>
+      <a href="mailto:petcarepuffin@gmail.com">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Features</h4>
+      <a href="index.html#features">Health tracking</a>
+      <a href="index.html#features">Vaccine reminders</a>
+      <a href="index.html#features">Daily activity</a>
+      <a href="index.html#features">Vet finder</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> Puffin. Since 2026 · Made with love for every paw.</span>
+    <span class="footer-links"><a href="#">Privacy</a><a href="#">Terms</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js?v=11" defer></script>
+<script src="js/faq.js?v=11" defer></script>
+</body>
+</html>

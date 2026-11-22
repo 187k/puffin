@@ -182,7 +182,8 @@ ul, ol { padding: 0; list-style: none; }
   content: ""; position: absolute; left: 14px; right: 14px; bottom: 3px; height: 1.5px;
   background: var(--espresso); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease);
 }
-.nav-menu a:not(.btn):hover::after { transform: scaleX(1); }
+.nav-menu a:not(.btn):hover::after,
+.nav-menu a[aria-current="page"]::after { transform: scaleX(1); }
 .nav-menu .nav-ask { display: inline-flex; align-items: center; gap: 7px; }
 .nav-ask svg { width: 15px; height: 15px; }
 .nav-menu-cta { display: none; }
@@ -568,12 +569,40 @@ ul, ol { padding: 0; list-style: none; }
 .journal-signs li { display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px 5px 6px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); font-size: 13.5px; font-weight: 700; }
 .journal-signs i { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--espresso); color: var(--cream); font-style: normal; font-size: 12px; }
 
+/* journal cards (home grid + "Baca juga" on article pages) */
+.j-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 28px); margin-top: clamp(20px, 3vw, 32px); }
+.j-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 0; }
+.j-card {
+  position: relative;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--cream-2);
+  border: 1px solid var(--line);
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.j-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
+.j-media { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--cream-3); overflow: hidden; }
+.j-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+.j-card:hover .j-media img { transform: scale(1.04); }
+.j-media--cutout { background: var(--sky); }
+.j-media--cutout img { object-fit: contain; mix-blend-mode: multiply; }
+.j-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 12px; padding: 22px 24px 26px; }
+.j-copy h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.25rem, 1.9vw, 1.5rem); line-height: 1.2; letter-spacing: -.005em; text-wrap: balance; }
+.j-copy h3 a::after { content: ""; position: absolute; inset: 0; }   /* whole card is clickable */
+.j-excerpt { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; color: var(--espresso-2); font-size: 15.5px; line-height: 1.6; }
+.j-more { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 4px; font-weight: 700; font-size: 15px; }
+.j-more svg { width: 16px; height: 16px; transition: transform .25s var(--ease); }
+.j-card:hover .j-more svg { transform: translateX(3px); }
+
 /* =========================================================
    FAQ
    ========================================================= */
 .faq-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 7vw, 110px); align-items: start; }
 .faq-intro { position: sticky; top: calc(var(--nav-h) + 30px); }
 .faq-intro .btn { margin-top: 30px; }
+.faq-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.faq-actions .btn { margin-top: 0; }
 .faq-item { border-top: 1px solid var(--line-strong); }
 .faq-item:last-child { border-bottom: 1px solid var(--line-strong); }
 .faq-q { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; text-align: left; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.2rem, 1.8vw, 1.5rem); line-height: 1.25; }
@@ -783,6 +812,7 @@ html.js [data-reveal].is-in { opacity: 1; translate: 0 0; }
   .faq-intro { position: static; }
   .journal-media { min-height: 0; aspect-ratio: 3 / 2; }
   .journal-media img { position: static; }
+  .j-grid--3 { grid-template-columns: 1fr 1fr; }
   .steps { grid-template-columns: 1fr; gap: 36px; }
   .step p { max-width: none; }
   .mission-grid { grid-template-columns: repeat(2, 1fr); }
@@ -800,6 +830,7 @@ html.js [data-reveal].is-in { opacity: 1; translate: 0 0; }
   .mission-grid, .values-grid { grid-template-columns: 1fr; }
   .values-grid .v-ico { margin-bottom: 24px; }
   .faq-a p { padding-right: 8px; }
+  .j-grid, .j-grid--3 { grid-template-columns: 1fr; }
   .chat-head { flex-wrap: wrap; }
   .chat-quota { margin-left: 0; width: 100%; flex-direction: row; align-items: center; justify-content: space-between; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
