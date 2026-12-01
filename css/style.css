@@ -175,12 +175,12 @@ ul, ol { padding: 0; list-style: none; }
 .nav-menu a:not(.btn) {
   position: relative;
   white-space: nowrap;
-  padding: 8px 14px;
+  padding: 8px 11px;
   font-weight: 600; font-size: 15px;
   color: var(--espresso);
 }
 .nav-menu a:not(.btn)::after {
-  content: ""; position: absolute; left: 14px; right: 14px; bottom: 3px; height: 1.5px;
+  content: ""; position: absolute; left: 11px; right: 11px; bottom: 3px; height: 1.5px;
   background: var(--espresso); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease);
 }
 .nav-menu a:not(.btn):hover::after,
@@ -188,6 +188,7 @@ ul, ol { padding: 0; list-style: none; }
 .nav-menu .nav-ask { display: inline-flex; align-items: center; gap: 7px; }
 .nav-ask svg { width: 15px; height: 15px; }
 .nav-menu-cta { display: none; }
+.nav-cta { white-space: nowrap; }
 
 .nav-toggle { display: none; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--espresso); position: relative; flex: none; }
 .nav-toggle span {

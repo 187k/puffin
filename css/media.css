@@ -30,7 +30,7 @@
 .media-video-actions small { font-size: 13.5px; color: rgba(255, 248, 231, .66); }
 
 /* ---------- Document cards ---------- */
-.m-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 28px); }
+.m-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 28px); }
 .m-card {
   position: relative;
   display: flex; flex-direction: column;
@@ -41,7 +41,7 @@
   transition: transform .4s var(--ease), box-shadow .4s var(--ease);
 }
 .m-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
-.m-thumb { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--sky); overflow: hidden; }
+.m-thumb { position: relative; display: block; aspect-ratio: 16 / 10; background: var(--sky); overflow: hidden; }
 .m-thumb img {
   position: absolute; inset: 22px; width: calc(100% - 44px); height: calc(100% - 44px);
   object-fit: contain;
@@ -66,7 +66,6 @@
 @media (max-width: 1024px) {
   .media-video { grid-template-columns: 1fr; }
   .media-video-copy { padding: 4px 6px 10px; }
-  .m-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
