@@ -1,0 +1,74 @@
+/* =========================================================
+   Puffin — Media kit page
+   (builds on css/style.css + css/article.css + css/faq.css:
+   tokens, nav, page header, contact card, closing call to action)
+   ========================================================= */
+
+/* ---------- Section headings ---------- */
+.media-section { padding-block: clamp(24px, 3.5vw, 44px); }
+.media-section:last-of-type { padding-bottom: clamp(48px, 6vw, 72px); }
+.media-head { max-width: 40em; margin-bottom: clamp(22px, 3vw, 34px); }
+.media-head h2 { margin: 14px 0 10px; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.1; letter-spacing: -.012em; text-wrap: balance; }
+.media-head h2 em { font-style: italic; font-weight: 300; }
+.media-head p { color: var(--espresso-2); }
+
+/* ---------- Video news release ---------- */
+.media-video {
+  display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  padding: clamp(16px, 2.6vw, 30px);
+  border-radius: var(--radius);
+  background: var(--espresso); color: var(--cream);
+}
+.media-player { border-radius: var(--radius-sm); overflow: hidden; background: #000; }
+.media-player video { display: block; width: 100%; height: auto; max-height: 70vh; background: #000; }
+.media-video-copy { padding: clamp(4px, 1vw, 12px) clamp(4px, 1.4vw, 18px) clamp(4px, 1vw, 12px) 0; }
+.media-video-copy h3 { margin: 14px 0 12px; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
+.media-video-copy h3 em { font-style: italic; font-weight: 300; }
+.media-video-copy p { color: rgba(255, 248, 231, .78); }
+.media-video-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 24px; }
+.media-video-actions small { font-size: 13.5px; color: rgba(255, 248, 231, .66); }
+
+/* ---------- Document cards ---------- */
+.m-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 28px); }
+.m-card {
+  position: relative;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--cream-2);
+  border: 1px solid var(--line);
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.m-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
+.m-thumb { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--sky); overflow: hidden; }
+.m-thumb img {
+  position: absolute; inset: 22px; width: calc(100% - 44px); height: calc(100% - 44px);
+  object-fit: contain;
+  filter: drop-shadow(0 12px 18px rgba(52, 31, 26, .26));
+  transition: transform 1s var(--ease);
+}
+.m-card:hover .m-thumb img { transform: scale(1.04); }
+.m-badge { position: absolute; z-index: 1; top: 16px; left: 16px; padding: 5px 13px; border-radius: 999px; background: var(--cream); font-size: 11.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.m-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 10px; padding: 22px 24px 24px; }
+.m-copy h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.25rem, 1.9vw, 1.5rem); line-height: 1.2; letter-spacing: -.005em; text-wrap: balance; }
+.m-copy h3 a::after { content: ""; position: absolute; inset: 0; z-index: 0; }   /* whole card opens the file */
+.m-desc { color: var(--espresso-2); font-size: 15.5px; line-height: 1.6; }
+.m-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+.m-meta span { padding: 2px 11px; border-radius: 999px; background: var(--cream-3); font-size: 12.5px; font-weight: 800; letter-spacing: .03em; color: var(--espresso-2); }
+.m-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px; width: 100%; padding-top: 8px; }
+.m-actions .btn { flex: 1 1 auto; justify-content: center; }
+.m-actions .btn svg { width: 17px; height: 17px; }
+/* icons here are a download arrow / eye, not a "go" arrow: nudge down instead of right */
+.m-actions .btn:hover svg, .media-video-actions .btn:hover svg { transform: translateY(2px); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .media-video { grid-template-columns: 1fr; }
+  .media-video-copy { padding: 4px 6px 10px; }
+  .m-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .m-grid { grid-template-columns: 1fr; }
+}
