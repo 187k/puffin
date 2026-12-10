@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="stylesheet" href="css/style.css?v=15">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -81,12 +81,10 @@
     <nav class="nav-menu" aria-label="Main">
       <a href="#about">About</a>
       <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="#mission">Mission</a>
       <a href="#journal">Article</a>
       <a href="faq.html">FAQ</a>
       <a href="media-kit.html">Media kit</a>
-      <a href="experts.html" aria-current="page">Experts</a>
+      <a href="experts.html">Experts</a>
       <a class="nav-ask" href="#ask"><svg><use href="#i-sparkles"/></svg>Ask Puff</a>
       <a class="btn btn-dark nav-menu-cta" href="#download">Get the app</a>
     </nav>
@@ -210,32 +208,103 @@
   </div>
 
   <!-- ============ ABOUT ============ -->
-  <section class="section about" id="about">
-    <div class="container about-grid">
-      <div class="about-visual" data-reveal>
-        <img src="images/logo-full.png" alt="Puffin — since 2026" width="800" height="859" loading="lazy">
+  <section class="about" id="about">
+    <div class="section about-band">
+      <div class="container about-grid">
+        <div class="about-visual" data-reveal>
+          <img src="images/logo-full.png" alt="Puffin — since 2026" width="800" height="859" loading="lazy">
+        </div>
+
+        <div class="about-copy">
+          <p class="label" data-reveal>About us</p>
+          <h2 class="h2" data-reveal style="--d:80ms">Pet care that's practical, organized — and <em>full of love.</em></h2>
+          <p class="lead" data-reveal style="--d:160ms">Puffin is a digital platform designed to help pet owners manage their pets' needs and well-being in a practical and organized way. Through health tracking, vaccination reminders, daily activity tracking and nearby veterinary clinic search, Puffin makes it easier to monitor your pet's health and activities in one convenient app.</p>
+          <blockquote class="belief" data-reveal style="--d:240ms">
+            <p>We believe every pet deserves proper attention and care to live a healthy and happy life.</p>
+          </blockquote>
+          <ul class="pill-row" data-reveal style="--d:320ms">
+            <li><svg><use href="#i-pulse"/></svg>Health tracking</li>
+            <li><svg><use href="#i-bell"/></svg>Vaccine reminders</li>
+            <li><svg><use href="#i-walk"/></svg>Daily activity</li>
+            <li><svg><use href="#i-pin"/></svg>Vet finder</li>
+          </ul>
+        </div>
       </div>
 
-      <div class="about-copy">
-        <p class="label" data-reveal>About us</p>
-        <h2 class="h2" data-reveal style="--d:80ms">Pet care that's practical, organized — and <em>full of love.</em></h2>
-        <p class="lead" data-reveal style="--d:160ms">Puffin is a digital platform designed to help pet owners manage their pets' needs and well-being in a practical and organized way. Through health tracking, vaccination reminders, daily activity tracking and nearby veterinary clinic search, Puffin makes it easier to monitor your pet's health and activities in one convenient app.</p>
-        <blockquote class="belief" data-reveal style="--d:240ms">
-          <p>We believe every pet deserves proper attention and care to live a healthy and happy life.</p>
-        </blockquote>
-        <ul class="pill-row" data-reveal style="--d:320ms">
-          <li><svg><use href="#i-pulse"/></svg>Health tracking</li>
-          <li><svg><use href="#i-bell"/></svg>Vaccine reminders</li>
-          <li><svg><use href="#i-walk"/></svg>Daily activity</li>
-          <li><svg><use href="#i-pin"/></svg>Vet finder</li>
-        </ul>
+      <!-- video -->
+      <div class="container about-video">
+        <div class="media-video" data-reveal>
+          <div class="media-player">
+            <video controls preload="metadata" playsinline aria-label="Puffin — A Happier Life for Every Paw" src="media/puffin-final.mp4#t=0.1">
+              Your browser doesn't support video playback. <a href="media/puffin-final.mp4">Download the video.</a>
+            </video>
+          </div>
+          <div class="media-video-copy">
+            <p class="label label--light">Watch</p>
+            <h3>Meet <em>Puffin</em></h3>
+            <p>A short video about Puffin and our belief that every paw deserves a happier life.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- vision & mission -->
+    <div class="section mission" id="mission">
+      <div class="container">
+        <div class="vision" data-reveal>
+          <div class="vision-copy">
+            <p class="label label--light">Our vision</p>
+            <p class="vision-quote">To become a trusted digital platform that supports pet well-being through <em>easy, practical, and integrated</em> health and activity management.</p>
+          </div>
+          <img class="vision-mark" src="images/logo-mark-cream.png" alt="" aria-hidden="true" width="499" height="400" loading="lazy">
+        </div>
+
+        <div class="section-head mission-head">
+          <p class="label" data-reveal>Our mission</p>
+          <h2 class="h2" data-reveal style="--d:80ms">Five promises we make to <em>every pet parent.</em></h2>
+        </div>
+
+        <div class="mission-grid">
+          <article class="m-card" data-reveal>
+            <span class="m-num">01</span>
+            <span class="m-ico"><svg><use href="#i-chart"/></svg></span>
+            <h3>Monitor with ease</h3>
+            <p>To make it easier for pet owners to monitor their pets' health and development.</p>
+          </article>
+          <article class="m-card" data-reveal style="--d:100ms">
+            <span class="m-num">02</span>
+            <span class="m-ico"><svg><use href="#i-bell"/></svg></span>
+            <h3>Never miss a moment</h3>
+            <p>To provide reminders for vaccination schedules, feeding times, and daily activities.</p>
+          </article>
+          <article class="m-card" data-reveal style="--d:200ms">
+            <span class="m-num">03</span>
+            <span class="m-ico"><svg><use href="#i-pin"/></svg></span>
+            <h3>Care close to home</h3>
+            <p>To help pet owners access information about nearby veterinary clinics and animal healthcare services.</p>
+          </article>
+          <article class="m-card" data-reveal>
+            <span class="m-num">04</span>
+            <span class="m-ico"><svg><use href="#i-heart"/></svg></span>
+            <h3>Champion responsible care</h3>
+            <p>To raise awareness of the importance of responsible pet care and animal well-being.</p>
+          </article>
+          <article class="m-card" data-reveal style="--d:100ms">
+            <span class="m-num">05</span>
+            <span class="m-ico"><svg><use href="#i-sparkles"/></svg></span>
+            <h3>Organized, the digital way</h3>
+            <p>To create a more organized pet care experience through digital technology.</p>
+          </article>
+          <div class="m-card m-card--brand" data-reveal style="--d:200ms">
+            <img src="images/logo-mark.png" alt="" aria-hidden="true" width="499" height="400" loading="lazy">
+            <p>Five promises,<br>one happy paw.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-
-
-  <!-- ============ FEATURES ============ -->
+  <!-- ============ FEATURES + HOW IT WORKS ============ -->
   <section class="section features" id="features">
     <div class="container">
       <div class="section-head center">
@@ -401,91 +470,35 @@
           </div>
         </div>
       </article>
-    </div>
-  </section>
 
-  <!-- ============ HOW IT WORKS ============ -->
-  <section class="section how" id="how">
-    <div class="container">
-      <div class="section-head center">
-        <p class="label" data-reveal>How it works</p>
-        <h2 class="h2" data-reveal style="--d:80ms">Set it up once. <em>Puffin</em> handles the remembering.</h2>
-      </div>
-
-      <div class="steps">
-        <article class="step" data-reveal>
-          <span class="step-num">01</span>
-          <h3>Add your pet</h3>
-          <p>Create a profile with their name, breed, age and health notes. It only takes a minute.</p>
-        </article>
-        <article class="step" data-reveal style="--d:140ms">
-          <span class="step-num">02</span>
-          <h3>Build their routine</h3>
-          <p>Pick reminders for vaccines, meds, meals and walks — or customise them to fit your day.</p>
-        </article>
-        <article class="step" data-reveal style="--d:280ms">
-          <span class="step-num">03</span>
-          <h3>Relax &amp; enjoy</h3>
-          <p>Get nudges at the right time, see their progress and find a vet fast whenever you need one.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ VISION & MISSION ============ -->
-  <section class="section mission" id="mission">
-    <div class="container">
-      <div class="vision" data-reveal>
-        <div class="vision-copy">
-          <p class="label label--light">Our vision</p>
-          <p class="vision-quote">To become a trusted digital platform that supports pet well-being through <em>easy, practical, and integrated</em> health and activity management.</p>
+      <!-- how it works -->
+      <div class="how-block" id="how">
+        <div class="section-head center">
+          <p class="label" data-reveal>How it works</p>
+          <h2 class="h2" data-reveal style="--d:80ms">Set it up once. <em>Puffin</em> handles the remembering.</h2>
         </div>
-        <img class="vision-mark" src="images/logo-mark-cream.png" alt="" aria-hidden="true" width="499" height="400" loading="lazy">
-      </div>
 
-      <div class="section-head mission-head">
-        <p class="label" data-reveal>Our mission</p>
-        <h2 class="h2" data-reveal style="--d:80ms">Five promises we make to <em>every pet parent.</em></h2>
-      </div>
-
-      <div class="mission-grid">
-        <article class="m-card" data-reveal>
-          <span class="m-num">01</span>
-          <span class="m-ico"><svg><use href="#i-chart"/></svg></span>
-          <h3>Monitor with ease</h3>
-          <p>To make it easier for pet owners to monitor their pets' health and development.</p>
-        </article>
-        <article class="m-card" data-reveal style="--d:100ms">
-          <span class="m-num">02</span>
-          <span class="m-ico"><svg><use href="#i-bell"/></svg></span>
-          <h3>Never miss a moment</h3>
-          <p>To provide reminders for vaccination schedules, feeding times, and daily activities.</p>
-        </article>
-        <article class="m-card" data-reveal style="--d:200ms">
-          <span class="m-num">03</span>
-          <span class="m-ico"><svg><use href="#i-pin"/></svg></span>
-          <h3>Care close to home</h3>
-          <p>To help pet owners access information about nearby veterinary clinics and animal healthcare services.</p>
-        </article>
-        <article class="m-card" data-reveal>
-          <span class="m-num">04</span>
-          <span class="m-ico"><svg><use href="#i-heart"/></svg></span>
-          <h3>Champion responsible care</h3>
-          <p>To raise awareness of the importance of responsible pet care and animal well-being.</p>
-        </article>
-        <article class="m-card" data-reveal style="--d:100ms">
-          <span class="m-num">05</span>
-          <span class="m-ico"><svg><use href="#i-sparkles"/></svg></span>
-          <h3>Organized, the digital way</h3>
-          <p>To create a more organized pet care experience through digital technology.</p>
-        </article>
-        <div class="m-card m-card--brand" data-reveal style="--d:200ms">
-          <img src="images/logo-mark.png" alt="" aria-hidden="true" width="499" height="400" loading="lazy">
-          <p>Five promises,<br>one happy paw.</p>
+        <div class="steps">
+          <article class="step" data-reveal>
+            <span class="step-num">01</span>
+            <h3>Add your pet</h3>
+            <p>Create a profile with their name, breed, age and health notes. It only takes a minute.</p>
+          </article>
+          <article class="step" data-reveal style="--d:140ms">
+            <span class="step-num">02</span>
+            <h3>Build their routine</h3>
+            <p>Pick reminders for vaccines, meds, meals and walks — or customise them to fit your day.</p>
+          </article>
+          <article class="step" data-reveal style="--d:280ms">
+            <span class="step-num">03</span>
+            <h3>Relax &amp; enjoy</h3>
+            <p>Get nudges at the right time, see their progress and find a vet fast whenever you need one.</p>
+          </article>
         </div>
       </div>
     </div>
   </section>
+
 
   <!-- ============ CORE VALUES ============ -->
   <section class="section values" id="values">
@@ -589,15 +602,15 @@
           </div>
         </article>
         <article class="j-card" lang="id">
-          <a class="j-media" href="article-faq.html" tabindex="-1" aria-hidden="true">
-            <img src="images/article-faq.webp" width="1200" height="750" loading="lazy" alt="Seorang perempuan tertawa berlari di jalur pegunungan bersama anjing spaniel cokelat yang ceria">
-            <span class="journal-badge">FAQ</span>
+          <a class="j-media" href="media/puffin-qna.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/article-qna.webp" width="1200" height="750" loading="lazy" alt="Annisa Elbe, Founder Puffin, dan drh. Eka Dewi Wulandari dalam sesi wawancara">
+            <span class="journal-badge">Q&amp;A</span>
           </a>
           <div class="j-copy">
-            <p class="journal-meta"><span><svg><use href="#i-clock"/></svg>6 menit baca</span></p>
-            <h3><a href="article-faq.html">FAQ Puffin: Kenali Lebih Dekat Platform yang Bantu Perawatan Hewan Peliharaan</a></h3>
-            <p class="j-excerpt">Dari apa itu Puffin, fitur yang tersedia, hingga produk kolaborasi bersama Royal Canin — 14 pertanyaan yang sering ditanyakan.</p>
-            <span class="j-more" aria-hidden="true">Baca artikel <svg><use href="#i-arrow"/></svg></span>
+            <p class="journal-meta"><span><svg><use href="#i-clock"/></svg>4 menit baca</span><span><svg><use href="#i-book"/></svg>PDF · 3 halaman</span></p>
+            <h3><a href="media/puffin-qna.pdf" target="_blank" rel="noopener">Q&amp;A: Mengenal Peran Teknologi Puffin dalam Mendukung Kesehatan Hewan Peliharaan</a></h3>
+            <p class="j-excerpt">Wawancara bersama Annisa Elbe, Founder Puffin, dan drh. Eka Dewi Wulandari tentang latar belakang Puffin, fitur-fiturnya, dan peran teknologi dalam perawatan hewan.</p>
+            <span class="j-more" aria-hidden="true">Baca Q&amp;A (PDF) <svg><use href="#i-arrow"/></svg></span>
           </div>
         </article>
       </div>
