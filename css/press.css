@@ -19,3 +19,10 @@
 
 .press-title { margin: 14px 0 12px; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
 .press-title em { font-style: italic; font-weight: 300; }
+
+/* Press conference write-up under the videos */
+.press-story { max-width: 720px; margin-inline: auto; }
+.press-story h2 { margin-bottom: 10px; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.12; letter-spacing: -.012em; text-wrap: balance; }
+.press-story h2 em { font-style: italic; font-weight: 300; }
+.press-story > .press-dateline { margin-bottom: 1.6em; font-size: 15px; font-weight: 800; letter-spacing: .03em; }
+.press-story > .press-tagline { margin: 1.8em 0 0; font-weight: 800; color: var(--espresso); }
